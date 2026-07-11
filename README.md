@@ -29,16 +29,8 @@ A high-performance automation ecosystem engineered with Java and TestNG.
 ---
 
 ### 📊 Tech Stack
-
-<p align="left">
-  <!-- Core GitHub Statistics Card -->
-  Resume:** [Resume](https://docs.google.com/document/d/1K6tz9CH56iuH6XH80vPba5d2-EABPueQqPsTQOM4wjc/edit?usp=sharing)
-  Cover Letter: ** [Cover Letter](https://docs.google.com/document/d/1j5aLQeMRXhcUwESy5_9DibHcsCi2cf45Z-IK33gj1is/edit?usp=sharing)
-  
-  <!-- Most Used Languages Card -->
-  <img src="https://sauravnayak.vercel.app" alt="Top Languages" height="150" />
-</p>
-
+- **Resume:** [Resume](https://docs.google.com/document/d/1K6tz9CH56iuH6XH80vPba5d2-EABPueQqPsTQOM4wjc/edit?usp=sharing)
+- **Cover Letter:** [Cover Letter](https://docs.google.com/document/d/1j5aLQeMRXhcUwESy5_9DibHcsCi2cf45Z-IK33gj1is/edit?usp=sharing)
 ---
 
 ### 📫 Connect With Me
