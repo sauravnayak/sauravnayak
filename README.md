@@ -20,7 +20,7 @@ I build robust, thread-safe, and highly scalable test automation frameworks. I s
 
 ### 🔧 Featured Project
 
-#### [Cross-Browser Selenium Framework](https://github.com)
+#### [Cross-Browser Selenium Framework](https://github.com/sauravnayak/varuas)
 A high-performance automation ecosystem engineered with Java and TestNG.
 * **Thread-Safe Architecture:** Uses `ThreadLocal<WebDriver>` to execute isolated multi-browser instances in parallel.
 * **Dynamic CLI Execution:** Fully configured via Maven Surefire to target specific browser engines on-the-fly (`-Dbrowser=safari`).
