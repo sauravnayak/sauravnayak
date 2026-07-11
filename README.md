@@ -39,8 +39,8 @@ A high-performance automation ecosystem engineered with Java and TestNG.
 
 ### 📫 Connect With Me
 
-- **LinkedIn:** [://linkedin.com](https://www.linkedin.com/in/sauravnayaksdet/)
-- **Portfolio / Blog:** [yourwebsite.com](https://yourwebsite.com)
+- **LinkedIn:** [linkedin.com](https://www.linkedin.com/in/sauravnayaksdet/)
+- **Portfolio / Blog:** [to be updated soon]()
 - **Email:** sauravnayak999@gmail.com
 
 *"Automating the boring stuff so humans can build the future."* 😊
