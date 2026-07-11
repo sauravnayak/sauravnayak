@@ -1,4 +1,49 @@
-## Hi there 👋
+# Hi there, I'm Saurav! 👋
+
+### 🚀 SDET  | Java & Mobile/Selenium Specialist
+SDET with 9 yrs automating mobile & web apps. Builds scalable frameworks using Selenium, Appium, Espresso, Java & Kotlin with CI/CD (Jenkins, Github). Skilled in test strategy, API testing, regression & release mgmt. Learning Playwright/TypeScript
+
+I build robust, thread-safe, and highly scalable test automation frameworks. I specialize in designing cross-browser parallel testing architectures that optimize execution speeds and seamlessly fit into modern CI/CD pipelines.
+
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+- **Languages:** Java, JavaScript, Kotlin
+- **Test Automation:** Selenium WebDriver,Appium,Espresso, TestNG, Rest Assured
+- **Build Tools & CI/CD:** Maven, Git, GitHub Actions, Jenkins
+- **Design Patterns:** Page Object Model (POM), Singleton, ThreadLocal Driver Management, PageFactory
+- **Browsers/Platform Architectures:** Chrome , Safari, Firefox, Android & iOS(basic) 
+
+---
+
+### 🔧 Featured Project
+
+#### [Cross-Browser Selenium Framework](https://github.com)
+A high-performance automation ecosystem engineered with Java and TestNG.
+* **Thread-Safe Architecture:** Uses `ThreadLocal<WebDriver>` to execute isolated multi-browser instances in parallel.
+* **Dynamic CLI Execution:** Fully configured via Maven Surefire to target specific browser engines on-the-fly (`-Dbrowser=safari`).
+* **Resilient Synchronisation:** Implements advanced explicit wait wrappers to completely eliminate flaky test instances.
+
+---
+
+### 📊 GitHub Stats
+
+<p align="left">
+  <img src="https://vercel.app" alt="Saurav's GitHub Stats" height="150" />
+  <img src="https://vercel.app" alt="Top Languages" height="150" />
+</p>
+
+---
+
+### 📫 Connect With Me
+
+- **LinkedIn:** [://linkedin.com](https://www.linkedin.com/in/sauravnayaksdet/)
+- **Portfolio / Blog:** [yourwebsite.com](https://yourwebsite.com)
+- **Email:** sauravnayak999@gmail.com
+
+*"Automating the boring stuff so humans can build the future."* 😊
 
 <!--
 **sauravnayak/sauravnayak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
