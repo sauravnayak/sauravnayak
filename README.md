@@ -28,11 +28,11 @@ A high-performance automation ecosystem engineered with Java and TestNG.
 
 ---
 
-### 📊 GitHub Stats
+### 📊 Tech Stack
 
 <p align="left">
   <!-- Core GitHub Statistics Card -->
-  <img src="https://sauravnayak.vercel.app" alt="Saurav's GitHub Stats" height="150" />
+  <img src="https://staticlearn.shine.com/l/m/images/blog/mobile/simple%20resume%20format.webp" alt="Saurav's Resume" height="150" />
   
   <!-- Most Used Languages Card -->
   <img src="https://sauravnayak.vercel.app" alt="Top Languages" height="150" />
