@@ -31,8 +31,11 @@ A high-performance automation ecosystem engineered with Java and TestNG.
 ### 📊 GitHub Stats
 
 <p align="left">
-  <img src="https://vercel.app" alt="Saurav's GitHub Stats" height="150" />
-  <img src="https://vercel.app" alt="Top Languages" height="150" />
+  <!-- Core GitHub Statistics Card -->
+  <img src="https://sauravnayak.vercel.app" alt="Saurav's GitHub Stats" height="150" />
+  
+  <!-- Most Used Languages Card -->
+  <img src="https://sauravnayak.vercel.app" alt="Top Languages" height="150" />
 </p>
 
 ---
