@@ -20,7 +20,7 @@ I build robust, thread-safe, and highly scalable test automation frameworks. I s
 
 ### 🔧 Featured Projects
 
-#### 📂 [SDET Coding & Framework Practice (interview-prep)](https://github.com)
+#### 📂 [SDET Coding & Framework Practice (interview-prep)](https://github.com/sauravnayak/interview-prep)
 A full-stack, companion assessment repository combining technical coding mastery with end-to-end automation execution.
 * **Full-Spectrum Testing:** Houses isolated sandboxes for data structures (DSA), RestAssured API scripts, and clean Selenium UI web validations.
 * **Interactive Step Logging:** Outfitted with custom Log4j2 Appenders that dynamically bind running application console streams directly into nested visual steps inside reports.
